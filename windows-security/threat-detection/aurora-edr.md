@@ -1,4 +1,4 @@
-# Aurora EDR — Sigma Detection & Endpoint Investigation
+# Aurora EDR - Sigma Detection & Endpoint Investigation
 
 A practical Windows endpoint detection reference for SOC analysts. Based on Aurora EDR study notes (pages 19–22), expanded with the Nextron user manual and original investigation examples.
 
