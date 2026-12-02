@@ -1,4 +1,4 @@
-# Osquery — Threat Hunting Cheat Sheet
+# Osquery - Threat Hunting Cheat Sheet
 
 A practical SQL reference for endpoint triage, host investigation, and evidence-driven threat hunting. Windows is the primary focus; Linux alternatives are marked separately.
 
