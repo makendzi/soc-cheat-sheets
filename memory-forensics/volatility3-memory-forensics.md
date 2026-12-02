@@ -1,4 +1,4 @@
-# Volatility 3 — Memory Forensics Cheat Sheet
+# Volatility 3 - Memory Forensics Cheat Sheet
 
 A practical Windows memory investigation reference for SOC analysts and DFIR learners. Use it to move from an unknown memory image to a defensible set of findings.
 
@@ -277,7 +277,7 @@ A good finding separates the observation from the interpretation. Example: "PID 
 
 ## References and scope
 
-- TryHackMe — Volatility room (training notes, pages 13–16 of the supplied study compilation): foundational plugin workflow, process/network analysis, DLLs, injection and kernel investigation.
+- TryHackMe - Volatility room (training notes, pages 13–16 of the supplied study compilation): foundational plugin workflow, process/network analysis, DLLs, injection and kernel investigation.
 - [Volatility 3 official documentation](https://volatility3.readthedocs.io/en/stable/)
 - [Official Windows plugin reference](https://volatility3.readthedocs.io/en/stable/volatility3.plugins.windows.html)
 - [Current malware plugin reference](https://volatility3.readthedocs.io/en/latest/volatility3.plugins.windows.malware.html)
