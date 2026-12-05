@@ -1,4 +1,4 @@
-# Atomic Red Team — Detection Validation Cheat Sheet
+# Atomic Red Team - Detection Validation Cheat Sheet
 
 A practical Windows-focused reference for SOC analysts and purple-team labs. Use only on explicitly authorized, isolated test systems.
 
@@ -113,7 +113,7 @@ The notes include PowerShell loops to enumerate techniques. The following exampl
 
 Avoid bulk execution: isolated tests make cause-and-effect correlation, cleanup and troubleshooting much easier.
 
-## 7. Practical Detection Validation — System Information Discovery
+## 7. Practical Detection Validation - System Information Discovery
 
 **Hypothesis:** a reviewed discovery test that launches `systeminfo.exe` should produce process-creation telemetry when process auditing is enabled.
 
