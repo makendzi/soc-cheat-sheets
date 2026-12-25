@@ -243,9 +243,9 @@ Paste the synthetic sample from section 3 and examine:
 
 | Phase | Check |
 |---|---|
-| 1 — Pre-decoding | Full event, timestamp, hostname, program name if available. |
-| 2 — Decoding | Correct decoder and exact field names/values. |
-| 3 — Filtering | Expected final rule ID, severity, description, and firedtimes. |
+| 1 - Pre-decoding | Full event, timestamp, hostname, program name if available. |
+| 2 - Decoding | Correct decoder and exact field names/values. |
+| 3 - Filtering | Expected final rule ID, severity, description, and firedtimes. |
 
 Test the base web rules (sections 2–4) before adding the optional CDB or Sysmon rules:
 
@@ -285,11 +285,11 @@ Check real alerts in the dashboard or `/var/ossec/logs/alerts/alerts.json` if JS
 
 ## References & Scope
 
-- Primary notes: TryHackMe — *Building Wazuh Rules*, pages 1–2 (decoders), 3–4 (rules and CDB), 5 (frequency), 6 (exclusions and overwrites).
-- [Wazuh 4.14 — Rules syntax](https://documentation.wazuh.com/4.14/user-manual/ruleset/ruleset-xml-syntax/rules.html)
-- [Wazuh 4.14 — Decoder syntax](https://documentation.wazuh.com/4.14/user-manual/ruleset/ruleset-xml-syntax/decoders.html)
-- [Wazuh 4.14 — Custom rules](https://documentation.wazuh.com/4.14/user-manual/ruleset/rules/custom.html)
-- [Wazuh 4.14 — Testing decoders and rules](https://documentation.wazuh.com/4.14/user-manual/ruleset/testing.html)
-- [Wazuh 4.14 — CDB lists](https://documentation.wazuh.com/4.14/user-manual/ruleset/cdb-list.html)
+- Primary notes: TryHackMe - *Building Wazuh Rules*, pages 1–2 (decoders), 3–4 (rules and CDB), 5 (frequency), 6 (exclusions and overwrites).
+- [Wazuh 4.14 - Rules syntax](https://documentation.wazuh.com/4.14/user-manual/ruleset/ruleset-xml-syntax/rules.html)
+- [Wazuh 4.14 - Decoder syntax](https://documentation.wazuh.com/4.14/user-manual/ruleset/ruleset-xml-syntax/decoders.html)
+- [Wazuh 4.14 - Custom rules](https://documentation.wazuh.com/4.14/user-manual/ruleset/rules/custom.html)
+- [Wazuh 4.14 - Testing decoders and rules](https://documentation.wazuh.com/4.14/user-manual/ruleset/testing.html)
+- [Wazuh 4.14 - CDB lists](https://documentation.wazuh.com/4.14/user-manual/ruleset/cdb-list.html)
 
 The simplified decoder, synthetic test data, custom IDs, severity choices, deployment checklist, and troubleshooting examples are additions to the room notes. XML and the sample regex were checked locally; actual matching and alert generation must be validated on a Wazuh manager.
