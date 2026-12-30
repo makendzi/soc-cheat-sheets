@@ -216,7 +216,7 @@ For each finding, document timestamps, hosts, ports, UID, relevant signatures an
 
 ## References
 
-- [TryHackMe — Brim](https://tryhackme.com/room/brim)
+- [TryHackMe - Brim](https://tryhackme.com/room/brim)
 - [Zed language reference](https://zed.brimdata.io/docs/language/overview)
 - [Zed uniq operator](https://zed.brimdata.io/docs/language/operators/uniq)
 - [Zed network_of function](https://zed.brimdata.io/docs/v1.7.0/language/functions/network_of)
