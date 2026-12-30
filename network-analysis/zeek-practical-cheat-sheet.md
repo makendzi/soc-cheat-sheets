@@ -207,11 +207,11 @@ Connection UID links records for the same connection. DNS and later HTTP traffic
 
 ## References
 
-- [TryHackMe — Zeek](https://tryhackme.com/room/zeekbro)
-- [TryHackMe — Zeek Exercises](https://tryhackme.com/room/zeekbroexercises)
-- [Zeek — Logs tutorial](https://docs.zeek.org/en/current/tutorial/logs.html)
-- [Zeek — Log reference](https://docs.zeek.org/en/current/reference/zeekscript/log-files.html)
-- [Zeek — File hashing policy](https://docs.zeek.org/en/lts/scripts/policy/frameworks/files/hash-all-files.zeek.html)
-- [Zeek — FTP brute-forcing detector](https://docs.zeek.org/en/current/scripts/policy/protocols/ftp/detect-bruteforcing.zeek.html)
+- [TryHackMe - Zeek](https://tryhackme.com/room/zeekbro)
+- [TryHackMe - Zeek Exercises](https://tryhackme.com/room/zeekbroexercises)
+- [Zeek - Logs tutorial](https://docs.zeek.org/en/current/tutorial/logs.html)
+- [Zeek - Log reference](https://docs.zeek.org/en/current/reference/zeekscript/log-files.html)
+- [Zeek - File hashing policy](https://docs.zeek.org/en/lts/scripts/policy/frameworks/files/hash-all-files.zeek.html)
+- [Zeek - FTP brute-forcing detector](https://docs.zeek.org/en/current/scripts/policy/protocols/ftp/detect-bruteforcing.zeek.html)
 
 Based on seven pages of training notes (PCAP processing, CLI filtering, signatures, scripts and packages). Investigation examples are supplementary, not room solutions. Commands assume Bash and TSV logs; adapt fields to the local Zeek version.
