@@ -1,4 +1,4 @@
-# TShark — Practical Network Investigation Cheat Sheet
+# TShark - Practical Network Investigation Cheat Sheet
 
 A CLI reference for SOC analysts investigating PCAP/PCAPNG files. Examples use `capture.pcapng`; replace it with your evidence file. All investigation commands below operate on local captures unless explicitly marked as live capture.
 
@@ -52,7 +52,7 @@ tshark -n -r capture.pcapng -Y 'tcp.port == 443 or dns'
 | Destination subnet | `dst net 192.0.2.0/24` | `ip.dst == 192.0.2.0/24` |
 | TCP destination port | `tcp dst port 443` | `tcp.dstport == 443` |
 | DNS | `port 53` | `dns` |
-| HTTP requests | — | `http.request` |
+| HTTP requests | - | `http.request` |
 
 ### Display filter operators
 
@@ -103,7 +103,7 @@ tshark -n -r capture.pcapng -Y 'ip.dst == 192.0.2.10 and tcp.dstport == 443' \
 
 **Counting rule:** packets, application requests, unique names and TCP streams are different quantities. Retransmissions and repeated DNS questions may inflate raw packet counts. `uniq` only removes adjacent duplicates; sort first. Do not include headers when counting.
 
-## 4. Statistics — Wireshark features in the CLI
+## 4. Statistics - Wireshark features in the CLI
 
 Use `tshark -n -r capture.pcapng -q -z STAT` with any of these statistics:
 
@@ -244,4 +244,4 @@ If a filter returns nothing, remove conditions one at a time, confirm the protoc
 - [TShark manual](https://www.wireshark.org/docs/man-pages/tshark.html)
 - [Wireshark display filter syntax](https://www.wireshark.org/docs/man-pages/wireshark-filter.html)
 - [Display Filter Reference](https://www.wireshark.org/docs/dfref/)
-- Study notes: TryHackMe — TShark: The Basics; TShark: CLI Wireshark Features.
+- Study notes: TryHackMe - TShark: The Basics; TShark: CLI Wireshark Features.
